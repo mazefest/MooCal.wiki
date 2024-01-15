@@ -1,5 +1,5 @@
 # Sidebar Title
 
-- [Home](wiki/Home)
+- [Home](MooCal)
 - [Default Calendar Styles](Default-Calendar-Styles)
 - [Further Implementation](Further-Implementation)
