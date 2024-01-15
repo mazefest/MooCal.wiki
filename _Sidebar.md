@@ -2,4 +2,4 @@
 
 - [Home](wiki/Home)
 - [Default Calendar Styles](Default-Calendar-Styles)
-- [Further Implementation](wiki/Further-Implementation)
+- [Further Implementation](Further-Implementation)
