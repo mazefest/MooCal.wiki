@@ -1,5 +1,5 @@
 # Sidebar Title
 
 - [Home](wiki/Home)
-- [Page 1](wiki/Page-1)
+- [Default Calendar Styles](wiki/Default Calendar Styles)
 - [Page 2](wiki/Page-2)
