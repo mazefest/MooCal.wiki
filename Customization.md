@@ -1,4 +1,4 @@
-# Customizing Month Headers
+# Customizing Month Header View
 
 You have complete access to the calendar month headers. This is usually where you will want to display the months name. You might want to add additional information, actionable items, or just your custom fonts. All is possible by accessing the `calendarHeaderView` parameter.
 
@@ -14,7 +14,7 @@ ScrollableCalendarView(
     })
 )
 ```
-[Default Header image]
+<img src="https://github.com/mazefest/MooCal/blob/master/ReadMeResources/WikiResources/CustomizingHeaderView/DefaultHeader.png" width="300" alt="">
 
 To customize further you will need to user the `calendarHeaderView` parameter, below is an example of where to add it. By default it is set to show the month name only.
 
@@ -77,3 +77,4 @@ When using the `.custom` implementation you will receive a `CalendarMonth` objec
 
 ```
 
+<img src="https://github.com/mazefest/MooCal/blob/master/ReadMeResources/WikiResources/CustomizingHeaderView/CustomHeader.png" width="300" alt="">
