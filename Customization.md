@@ -14,7 +14,9 @@ ScrollableCalendarView(
     })
 )
 ```
+<p align="center">
 <img src="https://github.com/mazefest/MooCal/blob/master/ReadMeResources/WikiResources/CustomizingHeaderView/DefaultHeader.png" width="300" alt="">
+<p/>
 
 To customize further you will need to user the `calendarHeaderView` parameter, below is an example of where to add it. By default it is set to show the month name only.
 
@@ -76,5 +78,6 @@ When using the `.custom` implementation you will receive a `CalendarMonth` objec
             )
 
 ```
-
+<p align="center">
 <img src="https://github.com/mazefest/MooCal/blob/master/ReadMeResources/WikiResources/CustomizingHeaderView/CustomHeader.png" width="300" alt="">
+<p/>
