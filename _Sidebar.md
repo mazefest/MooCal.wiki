@@ -4,4 +4,4 @@
 - [Default Calendar Styles](Default-Calendar-Styles)
 - [Customization](Customization)
 - [Further Implementation](Further-Implementation)
-- [Change Log](Change-Logs)
+- [Change Log](Change-Log)
