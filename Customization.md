@@ -55,7 +55,9 @@ Below is an example of custom day day of week indicator view.
         }
     }
 ```
-[Imag of custom implementation]
+<p align="center">
+<img src="https://github.com/mazefest/MooCal/blob/master/ReadMeResources/WikiResources/CustoizingDOWIndicatorView/customDOWIndicator.png" width="300" alt="">
+<p/>
 
 # Customizing Month Header View
 
