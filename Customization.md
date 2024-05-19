@@ -1,7 +1,10 @@
 # Customizing the Days Of Week Indicators
 
 The `Day Of Week Indicators` are the column headers of the calendar month view. ex: `M` representing `Monday` and so on. You can use the defaults we provide or also provide your own custom implementation.
-[]
+
+<p align="center">
+<img src="https://github.com/mazefest/MooCal/blob/master/ReadMeResources/WikiResources/CustoizingDOWIndicatorView/highlighDOWIndicator.png" width="300" alt="">
+<p/>
 
 We will use `ScrollableCalendarView` as an example of how use our defaults or provide your own custom view. You will do this by accessing the `calendarDayOfWeekInidcatorView` parameter and passing in an instance of the type `CalendarDayOfWeekIndicatorView`.
 
@@ -16,7 +19,9 @@ ScrollableCalendarView(
 
 This will give us the following result, `Day Of Week Indicators` with 3 letter abbreviations of the days of week.
 
-[photo here]
+<p align="center">
+<img src="https://github.com/mazefest/MooCal/blob/master/ReadMeResources/WikiResources/CustoizingDOWIndicatorView/dowIndicatorAbbreviated.png" width="300" alt="">
+<p/>
 
 Below are other options available, all are straight forward and work the same except for the `.custom(_)` implementation. 
 
