@@ -2,22 +2,34 @@
 
 The `Day Of Week Indicators` are the column headers of the calendar month view. ex: `M` representing `Monday` and so on. You can use the defaults we provide or also provide your own custom implementation.
 
-We will use `ScrollableCalendarView` as an example of how use our defaults or provide your own custom view.
+We will use `ScrollableCalendarView` as an example of how use our defaults or provide your own custom view. You will do this by accessing the `calendarDayOfWeekInidcatorView` parameter and passing in an instance of the type `CalendarDayOfWeekIndicatorView`.
+
+Below is an example of passing in the default `.abbreviated()`.
 
 ```swift        
 ScrollableCalendarView(
     viewModel: viewModel,
+    calendarDayOfWeekInidcatorView: .abbreviated()
 )
 ```
 
+This will give us the following result, `Day Of Week Indicators` with 3 letter abbreviations of the days of week.
+
+[photo here]
+
+Below are other options available, all are straight forward and work the same except for the `.custom(_)` implementation. 
+
 ```swift
 public enum CalendarDayOfWeekIndicatorView<DayOfWeekIndicatorView: View> {
-    case custom((DayOfWeek) -> (DayOfWeekIndicatorView))
-    case singleLetter
-    case abreviated
+    case custom((DayOfWeek) -> (DayOfWeekIndicatorView)) // your own custom view
+    case singleLetter(DayOfWeekIndicatorView = EmptyView()) // single letter indicator
+    case abbreviated(DayOfWeekIndicatorView = EmptyView()) // three letter indicator
 }
 ```
- 
+ The `custom(_)`. implementation contains a completion handler that gives your the `DayOfWeek` (ex: Monday) and then you will have to return the custom view to be presented.
+
+```swift
+```
 
 # Customizing Month Header View
 
