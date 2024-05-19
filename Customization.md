@@ -1,6 +1,7 @@
 # Customizing the Days Of Week Indicators
 
 The `Day Of Week Indicators` are the column headers of the calendar month view. ex: `M` representing `Monday` and so on. You can use the defaults we provide or also provide your own custom implementation.
+[]
 
 We will use `ScrollableCalendarView` as an example of how use our defaults or provide your own custom view. You will do this by accessing the `calendarDayOfWeekInidcatorView` parameter and passing in an instance of the type `CalendarDayOfWeekIndicatorView`.
 
@@ -9,7 +10,7 @@ Below is an example of passing in the default `.abbreviated()`.
 ```swift        
 ScrollableCalendarView(
     viewModel: viewModel,
-    calendarDayOfWeekInidcatorView: .abbreviated()
+    calendarDayOfWeekInidcatorView: .abbreviated() // <<-- Here
 )
 ```
 
@@ -26,10 +27,30 @@ public enum CalendarDayOfWeekIndicatorView<DayOfWeekIndicatorView: View> {
     case abbreviated(DayOfWeekIndicatorView = EmptyView()) // three letter indicator
 }
 ```
- The `custom(_)`. implementation contains a completion handler that gives your the `DayOfWeek` (ex: Monday) and then you will have to return the custom view to be presented.
+ The `custom(_)`. implementation will give you a completion handler that gives you the `DayOfWeek` (ex: Monday) and then you will have to return the custom view to be presented.
 
 ```swift
+            ScrollableCalendarView(
+                viewModel: viewModel,
+                calendarDayOfWeekInidcatorView: .custom({ dayOfWeek in 
+                    customDayOfWeekIndicatorView(dayOfWeek: dayOfWeek) // <<-- Your custom implementation (example below)
+                })
+            )
 ```
+
+Below is an example of custom day day of week indicator view.
+
+```swift
+    private func customDayOfWeekIndicatorView(dayOfWeek: DayOfWeek) -> some View {
+        ZStack {
+            Color.gray.opacity(0.33)
+                .cornerRadius(5.0)
+            Text(dayOfWeek.abbreviated)
+                .font(.system(.body, design: .rounded, weight: .semibold))
+        }
+    }
+```
+[Imag of custom implementation]
 
 # Customizing Month Header View
 
