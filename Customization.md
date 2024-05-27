@@ -142,3 +142,5 @@ When using the `.custom` implementation you will receive a `CalendarMonth` objec
 <p align="center">
 <img src="https://github.com/mazefest/MooCal/blob/master/ReadMeResources/WikiResources/CustomizingHeaderView/CustomHeader.png" width="300" alt="">
 <p/>
+
+# Customizing Calendar Days
