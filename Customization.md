@@ -196,4 +196,4 @@ var body: some View {
 
 This will be the result of the above code.
 
-<img src="ReadMeResources/Gif_CustomCalendar_Scroll.gif" width="200" alt="">
+<img src="ReadMeResources/Gif_CustomCalendar_Scroll.gif" width="200" alt="Image Loading">
