@@ -144,3 +144,56 @@ When using the `.custom` implementation you will receive a `CalendarMonth` objec
 <p/>
 
 # Customizing Calendar Days
+
+## Implementing Calendar Style (Custom Implementation)
+
+When choosing to use the custom implementation your code will look like the following. The Custom implementation provides a completion handler where you will return the `CalendarDay` of the view you need to draw, which gives you all you need to create your custom calendar day view, and then you will have to return the `View`.
+
+```swift
+var body: some View {
+    ScrollableCalendarView(
+        viewModel: viewModel,
+        calendarDayView: .custom( // <--- HERE
+            { calendarDay in
+                // Your custom view implementation here
+            }
+        )
+    )
+}
+```
+
+Now you will need to provide your custom view to the completion handle. The `CalendarDay` is going to be vital for doing so. I recommend creating a function that takes in a `CalendarDay` parameter and returns a view. Forexample:
+
+```swift
+private func customCalendarDayView(_ calendarDay: CalendarDay) -> some View {
+    ZStack {
+        RoundedRectangle(cornerRadius: 10.0)
+            .foregroundStyle(Color.gray.opacity(0.13))
+        Text(calendarDay.descriptor) // The day number. ex: 11
+            .bold()
+    }
+    .aspectRatio(contentMode: .fit)
+}
+```
+
+This function will return a rounded rectangle with the numbered day of month centered on top of it.
+
+Next you will need to put this function inside the completion handler.
+
+```swift
+var body: some View {
+    ScrollableCalendarView(
+        viewModel: viewModel,
+        calendarDayView: .custom(
+            { calendarDay in
+                customCalendarDayView(calendarDay) // <-- HERE
+            }
+        )
+    )
+}
+
+```
+
+This will be the result of the above code.
+
+<img src="ReadMeResources/Gif_CustomCalendar_Scroll.gif" width="200" alt="">
